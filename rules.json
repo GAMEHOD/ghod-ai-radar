@@ -1,0 +1,539 @@
+{
+  "version": 10,
+  "updated": "2026-12-04",
+  "aiAgents": [
+    {
+      "package": "com.mobilerun.portal",
+      "name": "Mobilerun Portal (Droidrun)",
+      "source": "https://docs.mobilerun.ai/framework/guides/device-setup"
+    },
+    {
+      "package": "com.droidrun.portal",
+      "name": "Droidrun Portal (รุ่นเก่า)",
+      "source": "https://www.cnblogs.com/clairejing/p/18970927"
+    },
+    {
+      "package": "com.blurr.voice",
+      "name": "Panda (Blurr)",
+      "source": "https://play.google.com/store/apps/details?id=com.blurr.voice"
+    },
+    {
+      "package": "com.ai.assistance.operit",
+      "name": "Operit AI",
+      "source": "https://github.com/AAswordman/Operit"
+    },
+    {
+      "package": "com.opendroid.aiagent",
+      "name": "OpenDroid",
+      "source": "https://github.com/JMAN730/opendroid"
+    },
+    {
+      "package": "com.orailnoor.privateagent",
+      "name": "PrivateAgent",
+      "source": "https://github.com/orailnoor/private-agent"
+    },
+    {
+      "package": "com.example.open_autoglm_android",
+      "name": "Open-AutoGLM-Android",
+      "source": "https://github.com/xinzezhu/Open-AutoGLM-Android"
+    },
+    {
+      "package": "app.pinky.companion",
+      "name": "Pinky",
+      "source": "https://github.com/DIYgod/pinky/blob/HEAD/android/companion/app/src/main/AndroidManifest.xml"
+    },
+    {
+      "package": "com.kilon.agentvscreen",
+      "name": "Agent VScreen",
+      "source": "https://github.com/kilolonion/agent-vscreen/blob/HEAD/app/src/main/AndroidManifest.xml"
+    },
+    {
+      "package": "com.privateagent.private_agent",
+      "name": "Jarvis",
+      "source": "https://github.com/AbuZar-Ansarii/Jarvis/blob/HEAD/android/app/src/main/AndroidManifest.xml"
+    },
+    {
+      "package": "com.phoneuse",
+      "name": "OpenPhoneUse",
+      "source": "https://github.com/joungminsung/OpenPhoneUse/blob/HEAD/app/src/main/AndroidManifest.xml"
+    }
+  ],
+  "aiInputMethods": [
+    {
+      "package": "com.android.adbkeyboard",
+      "name": "ADB Keyboard (ใช้กับ Open-AutoGLM และเครื่องมือ AI ผ่าน ADB)",
+      "source": "https://github.com/senzhk/ADBKeyBoard"
+    }
+  ],
+  "scamApps": [
+    {
+      "package": "com.aa.kredit.android",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.amorcash.credito.prestamo",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.app.lo.go",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.cashwow.cow.eg",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.dinero.profin.prestamo.credito.credit.credibus.loan.efectivo.cash",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.flashloan.wsft",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.guayaba.cash.okredito.mx.tala",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.loan.cash.credit.tala.prestmo.fast.branch.mextamo",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.mlo.xango",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.mmp.optima",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.mxolp.postloan",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.okey.prestamo",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.shuiyiwenhua.gl",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.swefjjghs.weejteop",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.truenaira.cashloan.moneycredit",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "king.credit.ng",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "ESET Research: SpyLoan (5 ธ.ค. 2023) https://www.welivesecurity.com/en/eset-research/beware-predatory-fintech-loan-sharks-use-android-apps-reach-new-depths/"
+    },
+    {
+      "package": "com.crownplay.vanity.address",
+      "name": "SparkCat (ขโมยรูปรหัสกระเป๋าคริปโต)",
+      "source": "Kaspersky: SparkCat (5 ก.พ. 2025) https://securelist.com/sparkcat-stealer-in-app-store-and-google-play/115385/"
+    },
+    {
+      "package": "com.atvnewsonline.app",
+      "name": "SparkCat (ขโมยรูปรหัสกระเป๋าคริปโต)",
+      "source": "Kaspersky: SparkCat (5 ก.พ. 2025) https://securelist.com/sparkcat-stealer-in-app-store-and-google-play/115385/"
+    },
+    {
+      "package": "com.bintiger.mall.android",
+      "name": "SparkCat (ขโมยรูปรหัสกระเป๋าคริปโต)",
+      "source": "Kaspersky: SparkCat (5 ก.พ. 2025) https://securelist.com/sparkcat-stealer-in-app-store-and-google-play/115385/"
+    },
+    {
+      "package": "com.websea.exchange",
+      "name": "SparkCat (ขโมยรูปรหัสกระเป๋าคริปโต)",
+      "source": "Kaspersky: SparkCat (5 ก.พ. 2025) https://securelist.com/sparkcat-stealer-in-app-store-and-google-play/115385/"
+    },
+    {
+      "package": "org.safew.messenger",
+      "name": "SparkCat (ขโมยรูปรหัสกระเป๋าคริปโต)",
+      "source": "Kaspersky: SparkCat (5 ก.พ. 2025) https://securelist.com/sparkcat-stealer-in-app-store-and-google-play/115385/"
+    },
+    {
+      "package": "org.safew.messenger.store",
+      "name": "SparkCat (ขโมยรูปรหัสกระเป๋าคริปโต)",
+      "source": "Kaspersky: SparkCat (5 ก.พ. 2025) https://securelist.com/sparkcat-stealer-in-app-store-and-google-play/115385/"
+    },
+    {
+      "package": "com.tonghui.paybank",
+      "name": "SparkCat (ขโมยรูปรหัสกระเป๋าคริปโต)",
+      "source": "Kaspersky: SparkCat (5 ก.พ. 2025) https://securelist.com/sparkcat-stealer-in-app-store-and-google-play/115385/"
+    },
+    {
+      "package": "com.bs.feifubao",
+      "name": "SparkCat (ขโมยรูปรหัสกระเป๋าคริปโต)",
+      "source": "Kaspersky: SparkCat (5 ก.พ. 2025) https://securelist.com/sparkcat-stealer-in-app-store-and-google-play/115385/"
+    },
+    {
+      "package": "com.sapp.chatai",
+      "name": "SparkCat (ขโมยรูปรหัสกระเป๋าคริปโต)",
+      "source": "Kaspersky: SparkCat (5 ก.พ. 2025) https://securelist.com/sparkcat-stealer-in-app-store-and-google-play/115385/"
+    },
+    {
+      "package": "com.sapp.starcoin",
+      "name": "SparkCat (ขโมยรูปรหัสกระเป๋าคริปโต)",
+      "source": "Kaspersky: SparkCat (5 ก.พ. 2025) https://securelist.com/sparkcat-stealer-in-app-store-and-google-play/115385/"
+    },
+    {
+      "package": "com.gjf2.office",
+      "name": "Remo \"ARK\" (โทรจันธนาคาร)",
+      "source": "Cyble: Remo banking trojan เล็งไทย/เวียดนาม/อินโดนีเซีย (29 ส.ค. 2023) https://cyble.com/blog/new-remo-android-banking-trojan-targets-over-50-banking-applications-and-crypto-wallets/"
+    },
+    {
+      "package": "com.gotoloan.cash",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.hm.happy.money",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.pret.loan.ligne.personnel",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.uang.belanja",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.prestamoseguro.ss",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.voscp.rapido",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.rupiahkilat.best",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.kreditku.kuindo",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.winner.rupiahcl",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.vay.cashloan.cash",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.restrict.bright.cowboy",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.credit.orange.enespeces.mtn.ouest.wave.argent.tresor.payer.pret",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.huaynamoney.prestamos.creditos.peru.loan.credit",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.credito.iprestamos.dinero.en.linea.chile",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.conseguir.sol.pe",
+      "name": "SpyLoan (แอปเงินกู้ขโมยข้อมูล)",
+      "source": "McAfee Labs: SpyLoan (25 พ.ย. 2024) https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/"
+    },
+    {
+      "package": "com.nfupay.s145",
+      "name": "PhantomCard (แอปปลอมขโมยข้อมูลบัตรผ่าน NFC)",
+      "source": "ThreatFabric: PhantomCard (14 ส.ค. 2025) https://www.threatfabric.com/blogs/phantomcard-new-nfc-driven-android-malware-emerging-in-brazil"
+    },
+    {
+      "package": "com.rc888.baxi.English",
+      "name": "PhantomCard (แอปปลอมขโมยข้อมูลบัตรผ่าน NFC)",
+      "source": "ThreatFabric: PhantomCard (14 ส.ค. 2025) https://www.threatfabric.com/blogs/phantomcard-new-nfc-driven-android-malware-emerging-in-brazil"
+    },
+    {
+      "package": "rb.system.com",
+      "name": "NGate (แอปปลอมขโมยข้อมูลบัตรผ่าน NFC)",
+      "source": "ESET Research: NGate (22 ส.ค. 2024) https://www.welivesecurity.com/en/eset-research/ngate-android-malware-relays-nfc-traffic-to-steal-cash/"
+    },
+    {
+      "package": "net.iceflow.arcticlink",
+      "name": "ArcticRAT (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Zimperium zLabs: ArcticRAT (12 พ.ย. 2026) https://zimperium.com/blog/arcticrat-ai-powered-android-rat"
+    },
+    {
+      "package": "net.frostlink.iceforge",
+      "name": "ArcticRAT (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Zimperium zLabs: ArcticRAT (12 พ.ย. 2026) https://zimperium.com/blog/arcticrat-ai-powered-android-rat"
+    },
+    {
+      "package": "com.yofund",
+      "name": "Wing สินเชื่อสะดวกสบาย (แอปเงินกู้ที่ สคบ. ระบุว่าแอบอ้างการรับรองจากหน่วยงานรัฐ)",
+      "source": "สคบ.: พบ 5 แอปเงินกู้แอบอ้างชื่อ สคบ. ธปท. ก.ล.ต. (19 พ.ค. 2026) https://www.ocpb.go.th/news_view.php?nid=17863 · ชื่อแพ็กเกจจากหน้า Google Play ของแอป (ถูกนำออกแล้ว) https://play.google.com/store/apps/details?id=com.yofund"
+    },
+    {
+      "package": "com.agbbh.kjdrttt",
+      "name": "Hirudo (โทรจันธนาคาร)",
+      "source": "ThreatFabric: Hirudo (14 ต.ค. 2026) https://www.threatfabric.com/blogs/hirudo-from-fake-updates-to-patched-banking-apps"
+    },
+    {
+      "package": "com.onev.vip",
+      "name": "Hirudo (โทรจันธนาคาร)",
+      "source": "ThreatFabric: Hirudo (14 ต.ค. 2026) https://www.threatfabric.com/blogs/hirudo-from-fake-updates-to-patched-banking-apps"
+    },
+    {
+      "package": "com.koishort.app",
+      "name": "Hirudo (โทรจันธนาคาร)",
+      "source": "ThreatFabric: Hirudo (14 ต.ค. 2026) https://www.threatfabric.com/blogs/hirudo-from-fake-updates-to-patched-banking-apps"
+    },
+    {
+      "package": "com.zoyatv.app",
+      "name": "Hirudo (โทรจันธนาคาร)",
+      "source": "ThreatFabric: Hirudo (14 ต.ค. 2026) https://www.threatfabric.com/blogs/hirudo-from-fake-updates-to-patched-banking-apps"
+    },
+    {
+      "package": "com.zk7qpx.mv9wlt",
+      "name": "Hirudo (โทรจันธนาคาร)",
+      "source": "ThreatFabric: Hirudo (14 ต.ค. 2026) https://www.threatfabric.com/blogs/hirudo-from-fake-updates-to-patched-banking-apps"
+    },
+    {
+      "package": "com.r9nkvx.qw2mpl",
+      "name": "Hirudo (โทรจันธนาคาร)",
+      "source": "ThreatFabric: Hirudo (14 ต.ค. 2026) https://www.threatfabric.com/blogs/hirudo-from-fake-updates-to-patched-banking-apps"
+    },
+    {
+      "package": "net.wgrjvz.toolyt93a",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "org.xrmhvlfx.litewnj3h",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "net.jsbzchba.clientpnzd",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "org.xifbep.utilityt50",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "io.svmlmt.mobilecu7sq",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "io.xccqt.helper3mk",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "io.vvecxa.clientffb",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "io.crxti.systems11f",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "org.lfzfxjmb.securejp65",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "net.yexqoe.systemlshkq",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "net.mfiaekme.toolgdqvu",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "org.fxutpep.utility0ql",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "net.rhnrektl.mobilejrs",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "io.isvac.safemmz7g",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "com.zjper.litewens",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "org.pruvqil.appq1km",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "net.vsqomby.toolc4s1x",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "org.yhjrihi.managerrk9u6",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "io.nmflf.pro4d2ll",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Group-IB: Mirax (5 พ.ย. 2026) https://www.group-ib.com/blog/mirax-android-device-takeover-rat/"
+    },
+    {
+      "package": "org.lgvvfj.pluscqpuj",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Cleafy Labs: Mirax (หน้าเว็บระบุวันที่ 10/4/26) https://www.cleafy.com/cleafy-labs/mirax-a-new-android-rat-turning-infected-devices-into-potential-residential-proxy-nodes"
+    },
+    {
+      "package": "org.yjeiwd.plusdc71",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Cleafy Labs: Mirax (หน้าเว็บระบุวันที่ 10/4/26) https://www.cleafy.com/cleafy-labs/mirax-a-new-android-rat-turning-infected-devices-into-potential-residential-proxy-nodes"
+    },
+    {
+      "package": "org.dawme.secure5ny",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Cleafy Labs: Mirax (หน้าเว็บระบุวันที่ 10/4/26) https://www.cleafy.com/cleafy-labs/mirax-a-new-android-rat-turning-infected-devices-into-potential-residential-proxy-nodes"
+    },
+    {
+      "package": "org.azgaw.managergst1d",
+      "name": "Mirax (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Cleafy Labs: Mirax (หน้าเว็บระบุวันที่ 10/4/26) https://www.cleafy.com/cleafy-labs/mirax-a-new-android-rat-turning-infected-devices-into-potential-residential-proxy-nodes"
+    },
+    {
+      "package": "com.tiktok.premium.pro",
+      "name": "Bazuka (โทรจันขโมยรหัสและควบคุมเครื่อง)",
+      "source": "ThreatFabric: Bazuka (18 พ.ย. 2026) https://www.threatfabric.com/blogs/bazuka-the-fraud-framework-that-can-do-it-all"
+    }
+  ],
+  "suspectApps": [
+    {
+      "package": "siamr.apid.krungm.sexma",
+      "name": "มีตัง",
+      "added": "2026-11-14",
+      "reviewBy": "2027-02-12",
+      "source": "ข่าวระบุชื่อแอป: ช่อง 3 เที่ยงวันทันเหตุการณ์ (12 พ.ย. 2026) · แนวหน้า https://naewna.com/n/top-stories/164748 · DroidSans https://droidsans.com/illegal-loan-app-meetang-app-store-how-to-check · ถูกนำออกจาก App Store แล้ว (13 พ.ย. 2026) · ชื่อแพ็กเกจจากหน้า Google Play ของแอป https://play.google.com/store/apps/details?id=siamr.apid.krungm.sexma"
+    }
+  ],
+  "suspectAppsFormat": {
+    "package": "ชื่อแพ็กเกจของแอปเอง (ยืนยันจากหน้าร้านของแอป)",
+    "name": "ชื่อแอป",
+    "added": "วันที่ใส่",
+    "reviewBy": "วันที่ต้องทบทวน (ภายใน 90 วัน): หน่วยงานรัฐยืนยัน → ย้ายไป scamApps · มีข่าวแก้ไข/พิสูจน์ได้ → นำออก",
+    "source": "แหล่งข่าวอย่างน้อย 2 แหล่งที่ไม่เกี่ยวกันและระบุชื่อแอปตรงๆ — ผู้พัฒนาอนุมัติทุกรายการ · แอปแสดงแค่ 'พบแอปที่ต้องสงสัย · โปรดตรวจสอบอย่างระมัดระวัง' ไม่แสดงเหตุผลหรือแหล่งข่าว"
+  },
+  "scamAppsFormat": {
+    "package": "ชื่อแพ็กเกจของแอปหลอกลวงเอง (ห้ามใส่ชื่อแพ็กเกจของแอปจริงที่ถูกเลียนแบบ ไม่งั้นจะจับแอปจริงด้วย)",
+    "certSha256": [
+      "ลายเซ็น SHA-256 ของใบรับรอง (ไม่ใช่ SHA-256 ของไฟล์ APK)"
+    ],
+    "name": "ตระกูล/ชื่อที่รายงาน",
+    "source": "ผู้รายงาน วันที่ และลิงก์ — ต้องมีทุกรายการ"
+  },
+  "lookalike": {
+    "keywords": [
+      "ธนาคาร",
+      "กสิกร",
+      "ไทยพาณิชย์",
+      "กรุงไทย",
+      "กรุงศรี",
+      "ออมสิน",
+      "ธ.ก.ส",
+      "ทีทีบี",
+      "ธอส",
+      "kbank",
+      "k plus",
+      "kplus",
+      "scb",
+      "krungthai",
+      "krungsri",
+      "bangkok bank",
+      "gsb",
+      "mymo",
+      "baac",
+      "ttb",
+      "กรมสรรพากร",
+      "สรรพากร",
+      "กรมที่ดิน",
+      "การไฟฟ้า",
+      "กฟภ",
+      "กฟน",
+      "การประปา",
+      "กปภ",
+      "กปน",
+      "ประกันสังคม",
+      "กรมสอบสวนคดีพิเศษ",
+      "ดีเอสไอ",
+      "ตำรวจ",
+      "เป๋าตัง",
+      "ทางรัฐ",
+      "กรมบัญชีกลาง",
+      "กรมการปกครอง",
+      "กรมการขนส่ง",
+      "กรมศุลกากร",
+      "ปปง",
+      "dsi",
+      "thaid",
+      "paotang",
+      "revenue department",
+      "digital pension",
+      "บำเหน็จบำนาญ",
+      "สรรพสามิต",
+      "กระทรวงการคลัง",
+      "cgd"
+    ],
+    "note": "officialCertSha256 = ลายเซ็นของแอปธนาคาร/หน่วยงานจริง (ยกเว้นแอปจริงที่ติดตั้งนอกร้านทางการ) · ไม่ใช้ชื่อแพ็กเกจ เพราะแอปปลอมลอกชื่อแพ็กเกจของแอปจริงได้",
+    "officialCertSha256": []
+  }
+}
