@@ -1,6 +1,6 @@
 {
-  "version": 10,
-  "updated": "2026-12-04",
+  "version": 11,
+  "updated": "2026-12-16",
   "aiAgents": [
     {
       "package": "com.mobilerun.portal",
@@ -455,6 +455,201 @@
       "package": "com.tiktok.premium.pro",
       "name": "Bazuka (โทรจันขโมยรหัสและควบคุมเครื่อง)",
       "source": "ThreatFabric: Bazuka (18 พ.ย. 2026) https://www.threatfabric.com/blogs/bazuka-the-fraud-framework-that-can-do-it-all"
+    },
+    {
+      "package": "io.base.one887",
+      "name": "StreamRat (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "ThreatFabric: StreamRat (2 ก.ย. 2026) https://www.threatfabric.com/blogs/from-meta-ads-to-full-device-takeover-uncovering-streamrat"
+    },
+    {
+      "package": "io.meat.hint",
+      "name": "StreamRat (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "ThreatFabric: StreamRat (2 ก.ย. 2026) https://www.threatfabric.com/blogs/from-meta-ads-to-full-device-takeover-uncovering-streamrat"
+    },
+    {
+      "package": "com.modol.nap",
+      "name": "NFCShare (แอปธนาคารปลอมขโมยข้อมูลบัตรผ่าน NFC)",
+      "source": "D3Lab: NFCShare (8 มิ.ย. 2026) https://www.d3lab.net/nfcshare-evolves-from-a-banking-phishing-apk-to-a-github-hosted-android-nfc-fraud-campaign/"
+    },
+    {
+      "package": "com.messages.sms.messenger.textmessage.owyo",
+      "name": "Toll fraud: Messenger Pro (แอบส่ง SMS และสมัครบริการเสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.ms.phonecleaner.clean.junk.pkoza",
+      "name": "Toll fraud: Phone Cleaner Master (แอบส่ง SMS และสมัครบริการเสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.supono.ihgsvco",
+      "name": "Toll fraud: Cool Wallpaper (แอบส่ง SMS และสมัครบริการเสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.text.chat.messaging.sms.vccqaho",
+      "name": "Toll fraud: Text Chat (แอบส่ง SMS และสมัครบริการเสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.maxmessenger.sms.pkqlav",
+      "name": "Toll fraud: Max Messenger (แอบส่ง SMS และสมัครบริการเสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.pdfscanner.artyo",
+      "name": "Toll fraud: PDF Scanner Art (แอบส่ง SMS และสมัครบริการเสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.seeds.textsms.avon",
+      "name": "Toll fraud loader: Seed Text Messages (มีตัวโหลดโค้ดอันตรายของขบวนการ SMS เสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.instantmessages.textdatamessages",
+      "name": "Toll fraud loader: Instant Messages (มีตัวโหลดโค้ดอันตรายของขบวนการ SMS เสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.pdf.quantum.scanner",
+      "name": "Toll fraud loader: PDF Scanner Pro (มีตัวโหลดโค้ดอันตรายของขบวนการ SMS เสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.shrtsms.xxmessages",
+      "name": "Toll fraud loader: Short Messages (มีตัวโหลดโค้ดอันตรายของขบวนการ SMS เสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.efasms.magical.tmmssages",
+      "name": "Toll fraud loader: Text Magic Messages (มีตัวโหลดโค้ดอันตรายของขบวนการ SMS เสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "imagetopdf.pdfconverter.jpgtopdf.avabcl",
+      "name": "Toll fraud loader: Lite PDF Scanner (มีตัวโหลดโค้ดอันตรายของขบวนการ SMS เสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.tipro.smstext.message",
+      "name": "Toll fraud loader: Text Message Pro (มีตัวโหลดโค้ดอันตรายของขบวนการ SMS เสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.chatmessages.textsmsmessanger",
+      "name": "Toll fraud loader: Quick Chat Message (มีตัวโหลดโค้ดอันตรายของขบวนการ SMS เสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.cuff.textsms.messages.patk",
+      "name": "Toll fraud loader: Text Messages (มีตัวโหลดโค้ดอันตรายของขบวนการ SMS เสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.merclean.approximating",
+      "name": "Toll fraud loader: Go Cleaner Pro (มีตัวโหลดโค้ดอันตรายของขบวนการ SMS เสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.msg.quick.secure.chsrkm",
+      "name": "Toll fraud loader: Quick Message Pro (มีตัวโหลดโค้ดอันตรายของขบวนการ SMS เสียเงิน)",
+      "source": "CERT Polska: Toll fraud (23 ก.ย. 2026) https://cert.pl/en/posts/2026/09/tollfraud-analysis/"
+    },
+    {
+      "package": "com.junk.knock",
+      "name": "FvncBot (โทรจันธนาคารที่ควบคุมเครื่องได้)",
+      "source": "CERT Polska: FvncBot (30 มี.ค. 2026) https://cert.pl/posts/2026/03/analiza-fvncbot/"
+    },
+    {
+      "package": "com.core.town",
+      "name": "FvncBot (โทรจันธนาคารที่ควบคุมเครื่องได้)",
+      "source": "CERT Polska: FvncBot (30 มี.ค. 2026) https://cert.pl/posts/2026/03/analiza-fvncbot/"
+    },
+    {
+      "package": "com.pulsebookmanager.helper",
+      "name": "cifrat (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "CERT Polska: cifrat (3 เม.ย. 2026) https://cert.pl/en/posts/2026/04/cifrat-analysis/"
+    },
+    {
+      "package": "io.cifnzm.utility67pu",
+      "name": "cifrat (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "CERT Polska: cifrat (3 เม.ย. 2026) https://cert.pl/en/posts/2026/04/cifrat-analysis/"
+    },
+    {
+      "package": "com.xcvuc.ocnsxn",
+      "name": "Perseus (โทรจันธนาคารที่ควบคุมเครื่องได้)",
+      "source": "ThreatFabric: Perseus (19 มี.ค. 2026) https://www.threatfabric.com/blogs/perseus-dto-malware-that-takes-notes"
+    },
+    {
+      "package": "com.streamview.players",
+      "name": "Perseus (โทรจันธนาคารที่ควบคุมเครื่องได้)",
+      "source": "ThreatFabric: Perseus (19 มี.ค. 2026) https://www.threatfabric.com/blogs/perseus-dto-malware-that-takes-notes"
+    },
+    {
+      "package": "hobfjp.anrxf.cucm",
+      "name": "Massiv (โทรจันธนาคารที่ควบคุมเครื่องได้)",
+      "source": "ThreatFabric: Massiv (19 ก.พ. 2026) https://www.threatfabric.com/blogs/massiv-when-your-iptv-app-terminates-your-savings"
+    },
+    {
+      "package": "hfgx.mqfy.fejku",
+      "name": "Massiv (โทรจันธนาคารที่ควบคุมเครื่องได้)",
+      "source": "ThreatFabric: Massiv (19 ก.พ. 2026) https://www.threatfabric.com/blogs/massiv-when-your-iptv-app-terminates-your-savings"
+    },
+    {
+      "package": "tech.intel.dialer.updater",
+      "name": "Manic (โทรจันธนาคารที่ควบคุมเครื่องได้)",
+      "source": "ThreatFabric: Manic (20 ส.ค. 2026) https://www.threatfabric.com/blogs/manic-blend-between-banking-malware-and-spyware"
+    },
+    {
+      "package": "org.lenovo.storage.processor",
+      "name": "Manic (โทรจันธนาคารที่ควบคุมเครื่องได้)",
+      "source": "ThreatFabric: Manic (20 ส.ค. 2026) https://www.threatfabric.com/blogs/manic-blend-between-banking-malware-and-spyware"
+    },
+    {
+      "package": "tech.apple.dialer.scheduler",
+      "name": "Manic (โทรจันธนาคารที่ควบคุมเครื่องได้)",
+      "source": "ThreatFabric: Manic (20 ส.ค. 2026) https://www.threatfabric.com/blogs/manic-blend-between-banking-malware-and-spyware"
+    },
+    {
+      "package": "io.motorola.secure.executor",
+      "name": "Manic (โทรจันธนาคารที่ควบคุมเครื่องได้)",
+      "source": "ThreatFabric: Manic (20 ส.ค. 2026) https://www.threatfabric.com/blogs/manic-blend-between-banking-malware-and-spyware"
+    },
+    {
+      "package": "org.honor.secure.helper",
+      "name": "Manic (โทรจันธนาคารที่ควบคุมเครื่องได้)",
+      "source": "ThreatFabric: Manic (20 ส.ค. 2026) https://www.threatfabric.com/blogs/manic-blend-between-banking-malware-and-spyware"
+    },
+    {
+      "package": "dev.huawei.media.helper",
+      "name": "Manic (โทรจันธนาคารที่ควบคุมเครื่องได้)",
+      "source": "ThreatFabric: Manic (20 ส.ค. 2026) https://www.threatfabric.com/blogs/manic-blend-between-banking-malware-and-spyware"
+    },
+    {
+      "package": "twzlibwr.rlrkvsdw.bcfwgozi",
+      "name": "Datzbro (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "ThreatFabric: Datzbro (30 ก.ย. 2025) https://www.threatfabric.com/blogs/datzbro-rat-hiding-behind-senior-travel-scams"
+    },
+    {
+      "package": "orgLivelyYears.browses646",
+      "name": "Datzbro (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "ThreatFabric: Datzbro (30 ก.ย. 2025) https://www.threatfabric.com/blogs/datzbro-rat-hiding-behind-senior-travel-scams"
+    },
+    {
+      "package": "com.forest481.security",
+      "name": "Datzbro (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "ThreatFabric: Datzbro (30 ก.ย. 2025) https://www.threatfabric.com/blogs/datzbro-rat-hiding-behind-senior-travel-scams"
+    },
+    {
+      "package": "inedpnok.kfxuvnie.mggfqzhl",
+      "name": "Datzbro (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "ThreatFabric: Datzbro (30 ก.ย. 2025) https://www.threatfabric.com/blogs/datzbro-rat-hiding-behind-senior-travel-scams"
+    },
+    {
+      "package": "com.nmz.nmz",
+      "name": "Albiriox (โทรจันควบคุมเครื่องจากระยะไกล)",
+      "source": "Cleafy Labs: Albiriox (27 พ.ย. 2025) https://www.cleafy.com/cleafy-labs/albiriox-rat-mobile-malware-targeting-global-finance-and-crypto-wallets"
     }
   ],
   "suspectApps": [
